@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "AZidéia do Mor",
+  "short_name": "AZidéia",
+  "description": "Um calendário para transformar ideias em momentos a dois.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f3fa",
+  "theme_color": "#6e55a5",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
